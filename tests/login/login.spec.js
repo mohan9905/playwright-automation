@@ -12,7 +12,7 @@ test('Test site login page test', async ({ page }) => {
   await page.getByRole('button', { name: 'Submit' }).click();
 
   // Wait for dashboard
-  await expect(page).toHaveURL(/dashboard\.dz/);
+  await expect(page).toHaveURL(/dashboard\.dz/)
 
   // Handle Life Membership popup (if present)
   const popup = page.getByRole('dialog').filter({ hasText: 'Life Membership' });
